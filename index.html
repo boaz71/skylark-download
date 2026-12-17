@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skylark Flight Simulator</title>
-<meta name="description" content="סימולטור טיסה חינמי ל-Windows: חמישה מטוסים, שמונה שדות תעופה בארבעה אזורים בעולם, המראה, נחיתה, טיסת יעד, טיסה חופשית וטיסת לילה.">
+<meta name="description" content="סימולטור טיסה חינמי ל-Windows: שישה מטוסים, שמונה שדות תעופה בארבעה אזורים בעולם, המראה, נחיתה, טיסת יעד, טיסה חופשית וטיסת לילה.">
 <style>
 :root { --bg: #0b1420; --panel: #13202f; --line: #2a3f57; --sky: #8cc4f0; --gold: #f2c464; --text: #e6edf4; --dim: #9db0c3; }
 * { box-sizing: border-box; }
@@ -38,9 +38,9 @@ footer { text-align: center; color: var(--dim); font-size: 14px; margin-top: 28p
 <body>
 <main>
   <h1>SKYLARK</h1>
-  <p class="tag">חמישה מטוסים, שמונה שדות תעופה. סימולטור טיסה חינמי ל-Windows</p>
+  <p class="tag">שישה מטוסים, שמונה שדות תעופה. סימולטור טיסה חינמי ל-Windows</p>
   <video src="trailer.mp4" controls playsinline preload="metadata"></video>
-  <a class="btn" href="https://github.com/boaz71/skylark-download/releases/latest/download/Skylark.zip">הורדה למחשב Windows<small>Skylark.zip · בערך 38MB · הורדה מאובטחת מ-GitHub</small></a>
+  <a class="btn" href="https://github.com/boaz71/skylark-download/releases/latest/download/Skylark.zip">הורדה למחשב Windows<small>Skylark.zip · בערך 46MB · הורדה מאובטחת מ-GitHub</small></a>
   <section>
     <h2>איך מתחילים</h2>
     <ol>
@@ -52,9 +52,11 @@ footer { text-align: center; color: var(--dim); font-size: 14px; margin-top: 28p
   <section>
     <h2>מה יש במשחק</h2>
     <ul>
-      <li><b>חדש – קרבות אוויר:</b> מטוס הקרב STORMBIRD FX-9 מול גלים של מטוסי אויב, עם תותח, טילים מונחי חום ומבער אחורי</li>
-      <li><b>חדש – גרפיקה משופרת:</b> שמיים עם הילת שמש וכוכבים בלילה, ים שמשקף את השמיים ומבריק בשמש עם מים טורקיז ליד החוף, הרים עם תבליט, ועצים שונים לכל אזור (אורנים, עצים רחבים ודקלים) שזזים ברוח</li>
-      <li><b>חדש – שליטה קלה:</b> כשעוזבים את המקשים הכנפיים מתיישרות לבד, והמטוס מוגן מהזדקרות (אפשר לעבור לשליטה מציאותית בהגדרות)</li>
+      <li><b>חדש – תאי טייס אמיתיים:</b> לוח מחוונים עובד בתלת-ממד, מושבים, הגה ומצערות שזזים איתכם, ומטוסים שנבנו מחדש לפי מידות</li>
+      <li><b>חדש – נוף חדש:</b> שדות חקלאיים, סלע, עננים מוארים ועד 400 אלף עצים, ושדות תעופה עם האנגרים, מגדל, כלי רכב וצוות קרקע</li>
+      <li><b>חדש – מגדל פיקוח:</b> המגדל נותן אישורי המראה ונחיתה בקול. אפשר גם לדבר איתו בעברית או באנגלית (מקש N, דורש מפתחות OpenAI ו-Anthropic משלכם)</li>
+      <li><b>קרבות אוויר:</b> מטוס הקרב STORMBIRD FX-9 מול גלים של מטוסי אויב, עם תותח, טילים מונחי חום ומבער אחורי</li>
+      <li><b>שליטה קלה:</b> כשעוזבים את המקשים הכנפיים מתיישרות לבד, והמטוס מוגן מהזדקרות (אפשר לעבור לשליטה מציאותית בהגדרות)</li>
       <li><b>שישה מטוסים:</b> מטוס הדרכה, מטוס שטח להמראות קצרות, מטוס טיולים מהיר, טורבו-פרופ דו-מנועי, סילון קל ומטוס קרב, לכל אחד מהירויות ולוח מחוונים משלו</li>
       <li><b>ארבעה אזורים, שמונה שדות:</b> האי Skylark, טירול (אינסברוק וצל אם זה), הקריביים (סנט מארטן וסנט בארת') והנגב וים סוף (רמון ואילת)</li>
       <li><b>המראה:</b> מהמסלול ועד 1,000 רגל מעל השדה, עם ציון על הביצוע</li>
@@ -81,6 +83,7 @@ footer { text-align: center; color: var(--dim); font-size: 14px; margin-top: 28p
       <tr><td><kbd>Z</kbd></td><td>טייס אוטומטי (בטיסה חופשית)</td></tr>
       <tr><td><kbd>M</kbd> / <kbd>H</kbd></td><td>מפה / תצוגת נתונים</td></tr>
       <tr><td><kbd>SPACE</kbd> / <kbd>X</kbd></td><td>בקרב אוויר: תותח / טיל (אחרי LOCK)</td></tr>
+      <tr><td><kbd>N</kbd></td><td>דיבור עם המגדל</td></tr>
       <tr><td><kbd>ESC</kbd></td><td>השהיה</td></tr>
     </table>
   </section>
